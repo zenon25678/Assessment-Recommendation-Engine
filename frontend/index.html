@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHL Product Intelligence</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="logo-icon"><i class="fa-solid fa-brain"></i></div>
+                <span class="brand-name">SHL<span class="highlight">.ai</span></span>
+            </div>
+            
+            <nav class="main-nav">
+                <button class="nav-item active" onclick="switchView('search')" id="nav-search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <span>Search</span>
+                </button>
+                <button class="nav-item" onclick="switchView('chat')" id="nav-chat">
+                    <i class="fa-solid fa-message"></i>
+                    <span>Assistant</span>
+                </button>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <section id="view-search" class="view active">
+                <header class="view-header">
+                    <h1>Product Intelligence</h1>
+                    <p>Find the perfect assessment tools for your talent needs.</p>
+                </header>
+
+                <div class="search-container">
+                    <div class="search-box">
+                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                        <input type="text" id="product-search" placeholder="Describe the role or skill..." autocomplete="off">
+                        <button id="btn-search" class="primary-btn">Search</button>
+                    </div>
+                </div>
+
+                <div class="results-area" id="search-results">
+                    <div class="empty-state">
+                        <h3>Ready to Explore</h3>
+                        <p>Enter a job description to get AI-powered recommendations.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="view-chat" class="view">
+                <header class="view-header">
+                    <h1>SHL Assistant</h1>
+                    <p>Chat with our AI consultant.</p>
+                </header>
+
+                <div class="chat-interface">
+                    <div class="chat-messages" id="chat-messages">
+                        <div class="message system">
+                            <div class="message-content">
+                                <p>Hello! I'm your SHL AI Assistant. How can I help you today?</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chat-input-area">
+                        <div class="input-wrapper">
+                            <textarea id="chat-input" placeholder="Type your message..." rows="1"></textarea>
+                            <button id="btn-send"><i class="fa-solid fa-paper-plane"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

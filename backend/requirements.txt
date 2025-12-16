@@ -1,0 +1,10 @@
+﻿fastapi
+uvicorn
+huggingface_hub
+chromadb
+python-multipart
+pandas
+openpyxl
+tiktoken
+sentence-transformers
+python-dotenv
