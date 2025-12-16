@@ -1,4 +1,3 @@
-$content = @'
 # SHL Product Intelligence Engine (GenAI RAG Tool)
 
 A powerful, AI-driven Search and Chat application designed to help users intelligently navigate the SHL Product Catalog. This tool leverages **Retrieval-Augmented Generation (RAG)** to provide accurate, context-aware answers about SHL assessments while maintaining the ability to handle generic conversational queries.
